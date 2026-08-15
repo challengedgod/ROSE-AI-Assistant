@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.env
+*.log
+
+# Node / Next.js
+ui/node_modules/
+ui/.next/
+ui/out/
+
+# Workspace data
+rose_workspace/*
+!rose_workspace/.gitkeep
+
+# Editors
+.vscode/
+.idea/
